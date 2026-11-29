@@ -8,17 +8,18 @@ Proyek praktikum Pemrograman Perangkat Mobile (Sesi 07) menerapkan arsitektur be
 ## Screenshot Aplikasi
 
 ### 1. Tab Beranda (Sebelum Tugas Dicentang)
-<img width="1364" height="676" alt="beranda_sebelum" src="https://github.com/user-attachments/assets/70a98a4d-b8c6-4634-86c2-9de3d1bfefa8" />
+<img width="317" height="596" alt="tab_beranda" src="https://github.com/user-attachments/assets/5532b242-1a0d-4cf8-a3ff-55d2e7ae93e1" />
 
 ### 2. Tab Jadwal
-<img width="1365" height="678" alt="jadwal" src="https://github.com/user-attachments/assets/a1b6ba16-62fe-427c-9ddd-3c843f6aa176" />
+<img width="328" height="595" alt="jadwal" src="https://github.com/user-attachments/assets/232ab500-2409-499b-acff-a1d3a488cea6" />
 
 ### 3. Tab Tugas (Mencentang Tugas)
-<img width="1365" height="681" alt="tugas" src="https://github.com/user-attachments/assets/5157ac30-148f-4c1f-9033-ef194a185968" />
+<img width="322" height="590" alt="Ceklis" src="https://github.com/user-attachments/assets/4957eccb-563b-4bb5-a8f2-45e0b53f2fab" />
 
 ### 4. Tab Beranda (Setelah Tugas Dicentang)
-<img width="1365" height="683" alt="beranda_sesudah" src="https://github.com/user-attachments/assets/95ae8567-43a1-4968-8ba6-d138f7031713" />
+<img width="324" height="594" alt="sesudah_ceklis" src="https://github.com/user-attachments/assets/002f457a-97bd-42e0-9f9c-4afd2b7bd031" />
 
 ### 5. Tab Pengumuman
-<img width="1365" height="681" alt="pengumuman" src="https://github.com/user-attachments/assets/a32f7c0b-850e-4c23-b28b-95ce7f5536ca" />
+<img width="300" height="602" alt="pengumuman" src="https://github.com/user-attachments/assets/5537b8f5-5798-417e-a3bf-1b11a2feadce" />
+
 
